@@ -18,10 +18,11 @@
   <meta name="twitter:description" content="Direct conversation with an architect. No pre-sales layer." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=consultation" />
   <!-- Plausible: cookieless, EU-hosted. Script and events proxied via /pa/ (see _redirects) -->
   <script async src="/pa/script.js"></script>
   <script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init({endpoint:"/pa/event"})</script>
+  <script defer src="/journey.js"></script>
 </head>
 <body>
 
@@ -44,8 +45,8 @@
   <main>
     <section style="max-width:1220px; margin:0 auto; padding:80px 28px 56px">
       <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 28px">Conversation</p>
-      <h1 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(36px,5.6vw,72px); line-height:1.04; letter-spacing:-0.02em; margin:0 0 32px; max-width:22ch; text-wrap:pretty">Tell us what has to work, and by when.</h1>
-      <p style="font-size:19px; line-height:1.55; color:#413c34; margin:0; max-width:52ch; text-wrap:pretty">Two paragraphs is plenty. You will hear back from an architect who can read code and answer for delivery, usually within one working day. No pre-sales qualify-out, no account layer.</p>
+      <h1 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(36px,5.6vw,72px); line-height:1.04; letter-spacing:-0.02em; margin:0 0 32px; max-width:22ch; text-wrap:pretty">Talk to a senior architect.</h1>
+      <p style="font-size:19px; line-height:1.55; color:#413c34; margin:0; max-width:52ch; text-wrap:pretty">Request a 30-minute conversation or send a question by email. An architect will usually reply within one working day.</p>
     </section>
 
     <section style="max-width:1220px; margin:0 auto; padding:0 28px 80px">
@@ -55,7 +56,7 @@
         <div style="border:1px solid rgba(25,23,19,0.16); outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:32px 30px">
           
           <!-- Post-submission confirmation (hidden by default) -->
-          <div id="contact-success" style="display:none">
+          <div id="contact-success" tabindex="-1" role="status" style="display:none">
             <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:oklch(0.55 0.13 45); margin:0 0 18px">Received</p>
             <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:32px; line-height:1.15; margin:0 0 18px">Thank you — that is with an architect.</h2>
             <p style="font-size:16px; line-height:1.6; color:#413c34; margin:0 0 24px; text-wrap:pretty">We reply within one working day, usually with two or three questions and a suggested time. Nothing is added to a mailing list.</p>
@@ -67,56 +68,39 @@
             <input type="hidden" name="form-name" value="contact" />
             <input type="hidden" name="subject" value="[apoyar.io website] New enquiry for architects@apoyar.io" />
             <p hidden><label>Leave this empty <input name="bot-field" /></label></p>
+            <fieldset class="choices"><legend>How should we respond?</legend>
+              <label><input type="radio" name="reply" value="Email" checked> Email me</label>
+              <label><input type="radio" name="reply" value="Consultation"> Arrange a 30-minute call</label>
+            </fieldset>
+            <label id="availability">Preferred time and time zone (optional)
+              <input class="form-input" name="availability" placeholder="Tuesday morning, Madrid time">
+              <small>We’ll confirm a time by email.</small>
+            </label>
             <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:18px">
               <label style="display:flex; flex-direction:column; gap:8px">
                 <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Your name</span>
                 <input type="text" name="name" required="required" placeholder="Jane Okonjo" class="form-input" />
               </label>
               <label style="display:flex; flex-direction:column; gap:8px">
-                <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Company</span>
-                <input type="text" name="company" placeholder="Company or fund" class="form-input" />
-              </label>
-            </div>
-
-            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:18px">
-              <label style="display:flex; flex-direction:column; gap:8px">
                 <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Email</span>
                 <input type="email" name="email" required="required" placeholder="you@company.com" class="form-input" />
               </label>
-              <label style="display:flex; flex-direction:column; gap:8px">
-                <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Role</span>
-                <input type="text" name="role" placeholder="CTO, founder, operating partner" class="form-input" />
-              </label>
             </div>
-
-            <label style="display:flex; flex-direction:column; gap:8px">
-              <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">What sort of engagement</span>
-              <select name="engagement" class="form-select">
-                <option>Not sure yet — help me work it out</option>
-                <option>Proof of concept (Days · from £5k)</option>
-                <option>Architecture sprint (3–4 weeks · from £15k)</option>
-                <option>Build a new platform (Phased · from £45k)</option>
-                <option>Modernise or rescue an existing system</option>
-                <option>Managed run and support (Monthly SLA from £4.5k)</option>
-                <option>AI delivery transformation for our own team</option>
-                <option>ServiFlow or Sustentus enquiry</option>
+            <label>What do you need help with?
+              <select class="form-select" name="topic">
+                <option>General enquiry</option>
+                <option data-topic="cost">Reduce development costs</option>
+                <option data-topic="recovery">Recover a stalled project</option>
+                <option data-topic="legacy">Modernise a legacy system</option>
+                <option data-topic="launch">Launch a new product</option>
+                <option data-topic="support">Get 24×7 application support</option>
+                <option data-topic="ai">Introduce AI into delivery</option>
+                <option>ServiFlow or Sustentus</option>
               </select>
             </label>
-
-            <div style="display:flex; flex-direction:column; gap:10px">
-              <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Timeframe</span>
-              <input type="hidden" name="timeframe" id="timeframe-input" value="This quarter" />
-              <div style="display:flex; flex-wrap:wrap; gap:8px" id="timeframe-buttons">
-                <button type="button" class="timeframe-pill" data-val="Urgent">Urgent</button>
-                <button type="button" class="timeframe-pill active" data-val="This quarter">This quarter</button>
-                <button type="button" class="timeframe-pill" data-val="Next 6 months">Next 6 months</button>
-                <button type="button" class="timeframe-pill" data-val="Exploring">Exploring</button>
-              </div>
-            </div>
-
             <label style="display:flex; flex-direction:column; gap:8px">
               <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">What has to work, and by when</span>
-              <textarea name="brief" rows="6" required="required" placeholder="The system, the deadline, what happens if it slips. Two paragraphs is plenty." class="form-textarea" style="resize:vertical"></textarea>
+              <textarea name="brief" rows="4" required="required" placeholder="A sentence or two about your project is enough." class="form-textarea" style="resize:vertical"></textarea>
             </label>
 
             <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center">
@@ -129,27 +113,11 @@
 
         </div>
 
-        <!-- Sidebar / Direct contact & Fit criteria -->
         <div style="display:flex; flex-direction:column; gap:32px">
-          <div style="border:1px solid rgba(25,23,19,0.14)">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0; padding:18px 22px; border-bottom:1px solid rgba(25,23,19,0.14); background:#f2efe8">We are a fit when</p>
-            <div style="background:#f7f5f0; padding:22px 22px; display:flex; flex-direction:column; gap:14px; font-size:15px; line-height:1.55; color:#413c34">
-              <p style="margin:0">• The system is business-critical and failure has visible financial or operational consequences.</p>
-              <p style="margin:0">• You have an empowered decision-maker who can settle questions in days, not committees.</p>
-              <p style="margin:0">• You want senior architects answerable for the whole lifecycle rather than a revolving pool of contractors.</p>
-              <p style="margin:0">• You value speed of production through AI orchestration, paired with deterministic verification.</p>
-            </div>
+          <div class="call-note"><h2>On the call</h2>
+            <p>Tell us what you want to achieve and what’s getting in the way. We’ll discuss the biggest risk, what to tackle first and whether Apoyar can help.</p>
+            <p>There’s no need to prepare a presentation or a formal brief.</p>
           </div>
-
-          <div style="border:1px solid rgba(25,23,19,0.14)">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0; padding:18px 22px; border-bottom:1px solid rgba(25,23,19,0.14); background:#f2efe8">We are not a fit when</p>
-            <div style="background:#f7f5f0; padding:22px 22px; display:flex; flex-direction:column; gap:14px; font-size:15px; line-height:1.55; color:#5d5850">
-              <p style="margin:0">• You want to hire developers by the hour onto your own internal stand-up backlog.</p>
-              <p style="margin:0">• You need sixty people immediately for a vendor RFP procurement scorecard.</p>
-              <p style="margin:0">• You are looking for pure staff augmentation without architecture ownership.</p>
-            </div>
-          </div>
-
           <div style="border:1px solid rgba(25,23,19,0.14); outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:24px">
             <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 12px">Direct</p>
             <a href="mailto:architects@apoyar.io" style="font-family:Newsreader,Georgia,serif; font-size:24px; border-bottom:1px solid oklch(0.55 0.13 45); padding-bottom:3px; color:oklch(0.55 0.13 45)">architects@apoyar.io</a>
@@ -183,25 +151,24 @@
 
 </div>
 
-<!-- Lightweight, zero-dependency progressive enhancement for form state and timeframe pills -->
 <script>
   (function() {
     var form = document.getElementById('contact-form');
     var success = document.getElementById('contact-success');
     var resetBtn = document.getElementById('reset-btn');
-    var timeframeInput = document.getElementById('timeframe-input');
-    var pills = document.querySelectorAll('.timeframe-pill');
-
-    pills.forEach(function(pill) {
-      pill.addEventListener('click', function() {
-        pills.forEach(function(p) { p.classList.remove('active'); });
-        pill.classList.add('active');
-        if (timeframeInput) {
-          timeframeInput.value = pill.getAttribute('data-val');
-        }
-      });
-    });
-
+    const params = new URLSearchParams(location.search);
+    const topic = Array.from(form.elements.topic.options).find(o => o.dataset.topic === params.get('topic'));
+    if (topic) topic.defaultSelected = true;
+    if (params.get('call') === '1') form.elements.reply[1].checked = true;
+    function updateMode() {
+      const call = form.elements.reply.value === 'Consultation';
+      document.getElementById('availability').hidden = !call;
+      form.elements.availability.disabled = !call;
+      form.querySelector('[type=submit]').textContent = call ? 'Request a consultation' : 'Send enquiry';
+    }
+    form.addEventListener('change', updateMode);
+    updateMode();
+    form.addEventListener('input', () => window.plausible?.('Contact started'), {once:true});
     if (form && success) {
       var errorEl = document.getElementById('contact-error');
       form.addEventListener('submit', function(e) {
@@ -217,6 +184,8 @@
           if (!r.ok) throw new Error('HTTP ' + r.status);
           form.style.display = 'none';
           success.style.display = 'block';
+          success.focus();
+          if (form.elements.reply.value === 'Consultation') window.plausible?.('Consultation requested');
           if (window.plausible) window.plausible('Contact enquiry');
         }).catch(function() {
           if (errorEl) errorEl.style.display = 'block';
@@ -229,11 +198,7 @@
     if (resetBtn && form && success) {
       resetBtn.addEventListener('click', function() {
         form.reset();
-        pills.forEach(function(p, i) {
-          if (i === 1) p.classList.add('active');
-          else p.classList.remove('active');
-        });
-        if (timeframeInput) timeframeInput.value = 'This quarter';
+        updateMode();
         success.style.display = 'none';
         form.style.display = 'flex';
       });

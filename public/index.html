@@ -18,10 +18,11 @@
   <meta name="twitter:description" content="We design, build and operate the software your business depends on. Senior architects, AI-assisted delivery and clear ownership from architecture to ongoing support." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=consultation" />
   <!-- Plausible: cookieless, EU-hosted. Script and events proxied via /pa/ (see _redirects) -->
   <script async src="/pa/script.js"></script>
   <script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init({endpoint:"/pa/event"})</script>
+  <script defer src="/journey.js"></script>
 </head>
 <body>
 
@@ -43,15 +44,15 @@
 
   <main>
     <!-- Hero Section -->
-    <section id="top" style="max-width:1220px; margin:0 auto; padding:92px 28px 68px">
-      <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 32px">Software architecture · Engineering · Managed operations</p>
-      <h1 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(38px,6.2vw,84px); line-height:1.03; letter-spacing:-0.02em; margin:0; max-width:21ch; text-wrap:pretty">Build what’s next. Keep your business running.</h1>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:40px; margin-top:44px; align-items:start">
-        <div style="display:flex; flex-direction:column; gap:18px"><p style="font-size:19px; line-height:1.55; color:#413c34; margin:0; max-width:52ch; text-wrap:pretty">We design, build and operate the software your business depends on—from new platforms to the systems you already rely on.</p>
-        <p style="font-size:17px; line-height:1.6; color:#413c34; margin:0; max-width:58ch">Our senior architects work directly with your team, combining enterprise engineering experience with AI-assisted delivery. You get clear ownership from the first architectural decision through to production and ongoing support.</p></div>
-        <div style="display:flex; flex-direction:column; gap:14px">
-          <a href="contact.html" class="btn-primary">Talk to an architect<span style="font-family:'IBM Plex Mono',monospace; font-size:12px">→</span></a>
-          <a href="work.html" class="btn-outline">Explore our work<span style="font-family:'IBM Plex Mono',monospace; font-size:12px">→</span></a>
+    <section id="top" style="max-width:1220px; margin:0 auto; padding:58px 28px 48px">
+      <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 32px">Enterprise architecture · AI-orchestrated engineering · Managed operations</p>
+      <h1 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(38px,6.2vw,84px); line-height:1.03; letter-spacing:-0.02em; margin:0; max-width:28ch; text-wrap:pretty">Enterprise software.<br>Delivered faster. Built to last.</h1>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:40px; margin-top:30px; align-items:start">
+        <p style="font-size:19px;line-height:1.55;margin:0">Build a new platform or modernise the software you rely on. Our senior architects direct AI-assisted engineering and stay responsible for releases, monitoring and 24×7 support.</p>
+        <div style="display:grid;gap:14px">
+          <a class="btn-primary" href="contact.html?call=1">Request a 30-minute consultation <span>→</span></a>
+          <a class="btn-outline" href="#delivery">See how we deliver software <span>↓</span></a>
+          <small>Speak directly with a senior architect. We usually reply within one working day.</small>
         </div>
       </div>
     </section>
@@ -73,11 +74,30 @@
         </div>
         <div style="padding:34px 0 34px 28px">
           <p style="font-family:Newsreader,Georgia,serif; font-size:40px; font-weight:300; margin:0; line-height:1">24 yrs</p>
-          <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#6b655c; margin:10px 0 0; line-height:1.5">Operating since 2002 under the same company number</p>
+          <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#6b655c; margin:10px 0 0; line-height:1.5">Building and supporting enterprise software</p>
         </div>
       </div>
     </section>
 
+    <section class="focus">
+      <h2>What would you like to change?</h2>
+      <div class="routes">
+        <a href="contact.html?topic=cost"><strong>Reduce development costs</strong><span>Review where time and budget go →</span></a>
+        <a href="contact.html?topic=recovery"><strong>Recover a stalled project</strong><span>Identify what’s blocking the next release →</span></a>
+        <a href="contact.html?topic=legacy"><strong>Modernise a legacy system</strong><span>Plan changes around live operations →</span></a>
+        <a href="contact.html?topic=launch"><strong>Launch a new product</strong><span>Scope a working proof of concept →</span></a>
+        <a href="contact.html?topic=support"><strong>Get 24×7 application support</strong><span>Discuss monitoring and response times →</span></a>
+        <a href="contact.html?topic=ai"><strong>Introduce AI into delivery</strong><span>Choose a first project and define checks →</span></a>
+      </div>
+    </section>
+    <section id="delivery">
+      <div class="focus split">
+        <div><h2>How AI helps us release sooner.</h2>
+        <a class="btn-outline" href="about.html">Explore our approach <span>→</span></a></div>
+        <div><p>Suppose you need to change how a warehouse handles returns. An architect agrees the rules with your team first, including what happens when a label is missing.</p>
+        <p>AI tools then help engineers update the application, tests and documentation in parallel. We release the change in small steps after automated checks and human review, then monitor it in production.</p></div>
+      </div>
+    </section>
     <!-- Work Section & Telemetry -->
     <section style="max-width:1220px; margin:0 auto; padding:88px 28px 40px">
       <div style="display:flex; flex-wrap:wrap; gap:24px; align-items:flex-end; justify-content:space-between; margin-bottom:48px">
@@ -85,7 +105,7 @@
           <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 20px">Production proof</p>
           <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(32px,4.8vw,60px); line-height:1.05; letter-spacing:-0.02em; margin:0; max-width:20ch; text-wrap:pretty">What we have run in production.</h2>
         </div>
-        <a href="work.html" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase; border-bottom:1px solid oklch(0.55 0.13 45); padding-bottom:2px">The full record →</a>
+        <a href="work.html" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase; border-bottom:1px solid oklch(0.55 0.13 45); padding-bottom:2px">Explore our case studies →</a>
       </div>
 
       <article style="border-top:1px solid #191713; padding-top:32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:40px; margin-bottom:56px; align-items:start">
@@ -145,145 +165,6 @@
       </article>
     </section>
 
-    <!-- The Inversion Section -->
-    <section style="max-width:1220px; margin:0 auto; padding:88px 28px">
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:56px; align-items:start">
-        <div>
-          <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:oklch(0.55 0.13 45); margin:0 0 20px">How we deliver</p>
-          <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(32px,4.8vw,60px); line-height:1.05; letter-spacing:-0.02em; margin:0 0 28px; text-wrap:pretty">Faster delivery starts with clear decisions.</h2>
-          <p style="font-size:18px; line-height:1.6; color:#413c34; margin:0 0 20px; text-wrap:pretty">AI helps us accelerate analysis, implementation, testing and documentation. Our architects work with you to define the right outcome, resolve important decisions early and keep delivery aligned with your business.</p>
-          <p style="font-size:18px; line-height:1.6; color:#413c34; margin:0; text-wrap:pretty">Speed depends on sound architecture and disciplined review. We combine AI-assisted engineering with automated checks, human oversight and responsibility for the system once it is running.</p>
-        </div>
-
-        <div style="border:1px solid rgba(25,23,19,0.16); background:#f2efe8; padding:32px 28px">
-          <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c; margin:0 0 22px">What you can expect</p>
-          <div style="display:flex; flex-direction:column; gap:20px; font-size:15px; line-height:1.55">
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; padding-bottom:18px; border-bottom:1px solid rgba(25,23,19,0.1)">
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Clear direction</span><p style="margin:6px 0 0; color:#5d5850">We agree priorities, constraints and success criteria with your team.</p></div>
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:oklch(0.55 0.13 45)">Faster progress</span><p style="margin:6px 0 0; color:#191713">AI-assisted work moves forward against shared decisions and review checkpoints.</p></div>
-            </div>
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; padding-bottom:18px; border-bottom:1px solid rgba(25,23,19,0.1)">
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Defined scope</span><p style="margin:6px 0 0; color:#5d5850">Each engagement has agreed deliverables and a written definition of done.</p></div>
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:oklch(0.55 0.13 45)">Clear commercials</span><p style="margin:6px 0 0; color:#191713">We agree the scope and pricing before work begins, with changes discussed explicitly.</p></div>
-            </div>
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px">
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6b655c">Production readiness</span><p style="margin:6px 0 0; color:#5d5850">Monitoring, documentation and release processes are part of delivery.</p></div>
-              <div><span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:oklch(0.55 0.13 45)">Ongoing ownership</span><p style="margin:6px 0 0; color:#191713">The people who architected it operate it, back it with SLAs, and improve it every month.</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Six Shapes of Work -->
-    <section style="background:#191713; color:#f7f5f0">
-      <div style="max-width:1220px; margin:0 auto; padding:92px 28px">
-        <div style="display:flex; flex-wrap:wrap; gap:24px; align-items:flex-end; justify-content:space-between; margin-bottom:52px">
-          <div>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:oklch(0.74 0.11 45); margin:0 0 20px">Engagement shapes</p>
-            <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(32px,4.8vw,60px); line-height:1.05; letter-spacing:-0.02em; margin:0; max-width:20ch; text-wrap:pretty">Six ways to work with us.</h2>
-          </div>
-          <p style="font-size:16px; line-height:1.6; color:#b8b1a6; max-width:36ch; margin:0; text-wrap:pretty">Each has a duration, a named architect and a written definition of done. The first one takes days. No discovery that never ends, no bodies on a timesheet.</p>
-        </div>
-
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:1px; background:transparent">
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">01 · Proof of concept</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">See it working in days</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">A working proof of concept — real data paths, real screens, deployed to a URL you can put in front of your board or your customers. Scaffolded on lean modern infrastructure — Vercel, Railway, Netlify, Supabase — so a first version costs tens a month, not thousands.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · days, from £5k<br />One architect, one engineer</p>
-          </div>
-
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">02 · Architecture sprint</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">Decide what to build</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">A senior architect takes your intent apart and returns a target architecture, a delivery plan, a cost envelope and the structured context an AI-assisted team needs to execute it. Valuable on its own, whoever ends up building it.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · 3–4 weeks, from £15k<br />One architect, fixed fee</p>
-          </div>
-
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">03 · Platform build</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">Ship the thing</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">An orchestrated pod takes resolved intent to a deployed, monitored, documented system — parallel AI-assisted streams, human review gates, CI and tests from day one. Sustentus and ServiFlow were both built this way.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · 8–16 weeks, from £45k<br />Architect plus orchestrated pod</p>
-          </div>
-
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">04 · Modernise or rescue</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">Take on what you inherited</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">Undocumented .NET, PHP, Magento or in-house applications that still run the business — often arriving with an acquisition. We map what is really there, stabilise it, then modernise in increments you can stop at any point.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · 2-week assessment first (£10k)<br />Then staged, stoppable phases</p>
-          </div>
-
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">05 · Managed run</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">Run it for us</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">Release pipelines, monitoring, out-of-hours response, tier-1 resolution, capacity planning and a monthly report a board can read. Nine years and counting on our longest engagement.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · monthly SLA from £4.5k/mo<br />Rolling term, 24×7 cover</p>
-          </div>
-
-          <div style="outline:1px solid rgba(247,245,240,0.16); background:#191713; padding:34px 30px; display:flex; flex-direction:column; gap:16px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.74 0.11 45); margin:0">06 · AI delivery transformation</p>
-            <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0; line-height:1.15">Teach your team to work this way</h3>
-            <p style="font-size:15px; line-height:1.6; color:#b8b1a6; margin:0; flex:1; text-wrap:pretty">We install the method inside your own engineering organisation: structured context in the repository, multi-agent orchestration, review gates, and the governance that keeps auditors and boards comfortable with it.</p>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; line-height:1.7; color:#7d766c; margin:0; border-top:1px solid rgba(247,245,240,0.16); padding-top:14px">Shape · 6–12 weeks alongside your team<br />Ends with your people running it</p>
-          </div>
-        </div>
-
-        <p style="font-size:16px; line-height:1.6; color:#b8b1a6; margin:32px 0 0; max-width:74ch; text-wrap:pretty">Infrastructure is your choice, not our upsell. We deploy into your own cloud when governance requires it, and onto Vercel, Railway, Netlify or Supabase when the point is to prove something quickly at start-up cost. Either way the architecture is designed so the first deployment is not a dead end.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin-top:40px">
-          <a href="contact.html" class="btn-light">Book a scoping call<span style="font-family:'IBM Plex Mono',monospace; font-size:12px">→</span></a>
-          <p style="font-size:14px; color:#7d766c; margin:0">Thirty minutes with an architect. No pre-sales layer to get through.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Historical Depth -->
-    <section style="max-width:1220px; margin:0 auto; padding:0 28px 88px">
-      <div style="border:1px solid rgba(25,23,19,0.14); padding:36px 32px; background:#f2efe8">
-        <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:baseline; justify-content:space-between; margin-bottom:24px">
-          <h3 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:26px; margin:0">Before that</h3>
-          <p style="font-size:15px; color:#6b655c; margin:0; max-width:52ch; text-wrap:pretty">Twenty years of systems that had to work on day one. Several of them we invented outright.</p>
-        </div>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:1px; background:transparent">
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Multi-tenant ITSM</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">A1ServiceDesk</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Multi-tenant, multi-instance IT service management, in service at Heathrow Airport among others.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Contact infrastructure</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">CallMeServer</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Web call-back requests joined to a PBX. Bridge, queue management, call recording.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Hardware and network</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">UBANVPN</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">A portable VPN appliance — specified, engineered and brought to market as a product.</p>
-          </div>
-
-          <!-- Extended archive with smooth vanilla toggle -->
-          <div id="archive-row-1" style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px; display:none">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Asset management</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">Cineworld Plc</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">A CMDB application covering estate-wide configuration and asset management.</p>
-          </div>
-          <div id="archive-row-2" style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px; display:none">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Customer operations</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">MSG · Domino's</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Customer complaints handling for the UK's largest Domino's franchisee, across a large store estate.</p>
-          </div>
-          <div id="archive-row-3" style="outline:1px solid rgba(25,23,19,0.14); background:#f2efe8; padding:22px 20px; display:none">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; color:#6b655c; margin:0 0 8px">Commerce at scale</p>
-            <p style="font-size:16px; margin:0 0 6px; font-weight:500">Magento practice</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">A dedicated Magento agency: stores processing millions of transactions a year, migrations, and maintenance.</p>
-          </div>
-        </div>
-
-        <button type="button" id="toggle-archive-btn" class="btn-outline" style="margin-top:22px; padding:10px 16px; font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase">Show three more ↓</button>
-      </div>
-    </section>
-
     <!-- Products Section -->
     <section id="products" style="border-top:1px solid rgba(25,23,19,0.12); background:#f2efe8">
       <div style="max-width:1220px; margin:0 auto; padding:88px 28px">
@@ -292,7 +173,7 @@
             <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 20px">Our own platforms</p>
             <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(32px,4.8vw,60px); line-height:1.05; letter-spacing:-0.02em; margin:0; max-width:22ch; text-wrap:pretty">We use what we sell.</h2>
           </div>
-          <p style="font-size:16px; line-height:1.6; color:#5d5850; max-width:40ch; margin:0; text-wrap:pretty">Two platforms built this year by the method we bring to your work. Real users, real volume, real operations.</p>
+          <p style="font-size:16px; line-height:1.6; color:#5d5850; max-width:40ch; margin:0; text-wrap:pretty">See how our architects apply this approach to service management and B2B procurement.</p>
         </div>
 
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:1px; background:transparent; border:1px solid rgba(25,23,19,0.14)">
@@ -312,90 +193,30 @@
       </div>
     </section>
 
-    <!-- Method & Five Gates Overview -->
-    <section style="max-width:1220px; margin:0 auto; padding:88px 28px">
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:56px; align-items:start">
-        <div>
-          <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 20px">Method</p>
-          <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(32px,4.8vw,60px); line-height:1.05; letter-spacing:-0.02em; margin:0 0 24px; text-wrap:pretty">Clear checks at every stage.</h2>
-          <p style="font-size:18px; line-height:1.6; color:#413c34; margin:0 0 20px; text-wrap:pretty">Multi-agent orchestration allows multiple change streams to run in parallel without colliding — but only when intent is resolved first and context is kept in the repository.</p>
-          <p style="font-size:17px; line-height:1.6; color:#5d5850; margin:0 0 32px; text-wrap:pretty">Nothing reaches production because an AI model sounded confident. Every commit passes through human architectural review and deterministic verification.</p>
-          <a href="about.html" class="btn-outline">Read how the method works<span style="font-family:'IBM Plex Mono',monospace; font-size:12px">→</span></a>
-        </div>
-
-        <div style="display:flex; flex-direction:column; gap:1px; background:transparent; border:1px solid rgba(25,23,19,0.14)">
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:22px 24px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.55 0.13 45); margin:0 0 8px">Gate 01</p>
-            <p style="font-size:17px; font-weight:500; margin:0 0 6px">Resolve intent</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Ambiguity is settled by architects up front, not during pull requests.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:22px 24px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.55 0.13 45); margin:0 0 8px">Gate 02</p>
-            <p style="font-size:17px; font-weight:500; margin:0 0 6px">Contextualise</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Rules, boundaries and interfaces versioned directly in the codebase.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:22px 24px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.55 0.13 45); margin:0 0 8px">Gate 03</p>
-            <p style="font-size:17px; font-weight:500; margin:0 0 6px">Build in parallel</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Specification, code, tests and docs progress simultaneously.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:22px 24px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.55 0.13 45); margin:0 0 8px">Gate 04</p>
-            <p style="font-size:17px; font-weight:500; margin:0 0 6px">Verify</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Automated CI, tests, security audits, and a named human sign-off.</p>
-          </div>
-          <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:22px 24px">
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; color:oklch(0.55 0.13 45); margin:0 0 8px">Gate 05</p>
-            <p style="font-size:17px; font-weight:500; margin:0 0 6px">Run and answer for it</p>
-            <p style="font-size:14px; line-height:1.55; color:#5d5850; margin:0">Telemetry, out-of-hours rota, and monthly board-level reporting.</p>
-          </div>
-        </div>
-      </div>
+    <section class="focus split" id="pricing">
+      <div><h2>Where to start.</h2><p>Agree the scope, fee and deliverables with a named architect before work begins.</p>
+      <a class="btn-outline" href="engagements.html">Compare all six engagements <span>→</span></a></div>
+      <dl class="fees">
+        <dt>Working proof of concept</dt><dd>from £5k</dd>
+        <dt>Two-week system assessment</dt><dd>£10k</dd>
+        <dt>Architecture sprint</dt><dd>from £15k</dd>
+        <dt>Platform build</dt><dd>from £45k</dd>
+        <dt>Managed operations</dt><dd>from £4.5k/month</dd>
+      </dl>
     </section>
-
-    <!-- Credibility & Foundation Section -->
-    <section style="border-top:1px solid rgba(25,23,19,0.12); background:#f2efe8">
-      <div style="max-width:1220px; margin:0 auto; padding:80px 28px">
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:52px">
-          <div>
-            <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 20px">The firm</p>
-            <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(28px,3.8vw,48px); line-height:1.1; letter-spacing:-0.015em; margin:0 0 20px; text-wrap:pretty">Accountability you can actually speak to.</h2>
-            <p style="font-size:17px; line-height:1.6; color:#413c34; margin:0 0 16px; max-width:48ch; text-wrap:pretty">Our senior architects bring decades of experience designing, delivering and operating business systems. You work directly with the people responsible for the architecture and delivery.</p>
-            <p style="font-size:17px; line-height:1.6; color:#413c34; margin:0; max-width:48ch; text-wrap:pretty">We cap each lead architect at four concurrent engagements to protect time for architectural decisions, delivery oversight and direct client contact.</p>
-          </div>
-
-          <div style="display:flex; flex-direction:column; gap:1px; background:transparent; border:1px solid rgba(25,23,19,0.14); align-self:start">
-            <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:24px">
-              <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 10px">Registered</p>
-              <p style="font-size:16px; line-height:1.5; margin:0">Apoyar Limited · Company 04178758<br />England &amp; Wales, incorporated 2002</p>
-            </div>
-            <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:24px">
-              <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 10px">HQ &amp; Engineering Hubs</p>
-              <p style="font-size:16px; line-height:1.5; margin:0 0 10px">29 Brewhouse Lane, London SW15 2JX, United Kingdom</p>
-              <p style="font-size:15px; line-height:1.55; color:#5d5850; margin:0">Teams operating across UK, EU and India for overlapping delivery and 24×7 operational coverage.</p>
-            </div>
-            <div style="outline:1px solid rgba(25,23,19,0.14); background:#f7f5f0; padding:24px">
-              <p style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#6b655c; margin:0 0 10px">Technology Estate</p>
-              <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; color:#413c34">
-                <p style="margin:0"><strong style="color:#191713">Cloud:</strong> Azure, AWS, Vercel, Netlify, Railway</p>
-                <p style="margin:0"><strong style="color:#191713">Data:</strong> Postgres, Supabase, Redis, SQL Server</p>
-                <p style="margin:0"><strong style="color:#191713">Core:</strong> .NET Core, PHP, TypeScript, Python</p>
-                <p style="margin:0"><strong style="color:#191713">AI Stack:</strong> Claude, OpenAI, Gemini, Grok</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="focus split" style="border-top:1px solid #ccc6bc">
+      <h2>Who will lead your project?</h2>
+      <div><p>You work directly with the senior architect responsible for your system, from the first design decision through release and ongoing support. Each lead architect takes on at most four engagements at a time.</p>
+      <a class="btn-outline" href="about.html">How our architects work <span>→</span></a></div>
     </section>
-
     <!-- Final Call to Action -->
     <section style="background:#191713; color:#f7f5f0">
       <div style="max-width:1220px; margin:0 auto; padding:96px 28px">
-        <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(30px,4.6vw,58px); line-height:1.06; letter-spacing:-0.02em; margin:0 0 28px; max-width:22ch; text-wrap:pretty">Tell us what has to work, and when.</h2>
-        <p style="font-size:18px; line-height:1.6; color:#b8b1a6; margin:0 0 36px; max-width:54ch; text-wrap:pretty">A new platform, an inherited application, or an engineering organisation that needs to work differently. Send two paragraphs and you will get an architect's reply, not a brochure.</p>
+        <h2 style="font-family:Newsreader,Georgia,serif; font-weight:300; font-size:clamp(30px,4.6vw,58px); line-height:1.06; letter-spacing:-0.02em; margin:0 0 28px; max-width:22ch; text-wrap:pretty">What could we solve in 30 minutes?</h2>
+        <p style="font-size:18px; line-height:1.6; color:#b8b1a6; margin:0 0 36px; max-width:54ch; text-wrap:pretty">Bring one challenge to a senior architect. Together we’ll identify the main delivery risk and agree a practical next step.</p>
         <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:center">
           <a href="mailto:architects@apoyar.io" style="font-family:Newsreader,Georgia,serif; font-size:clamp(22px,2.6vw,32px); color:#f7f5f0; border-bottom:1px solid oklch(0.74 0.11 45); padding-bottom:6px" class="hover-rust-bright">architects@apoyar.io</a>
-          <a href="contact.html" class="btn-light" style="padding:14px 20px">Send a brief <span style="font-family:'IBM Plex Mono',monospace">→</span></a>
+          <a href="contact.html?call=1" class="btn-light" style="padding:14px 20px">Request a consultation <span style="font-family:'IBM Plex Mono',monospace">→</span></a>
         </div>
       </div>
     </section>
@@ -421,29 +242,6 @@
   </footer>
 
 </div>
-
-<!-- Progressive enhancement for 'Show three more' archive toggle -->
-<script>
-  (function() {
-    var btn = document.getElementById('toggle-archive-btn');
-    var rows = [
-      document.getElementById('archive-row-1'),
-      document.getElementById('archive-row-2'),
-      document.getElementById('archive-row-3')
-    ];
-    var expanded = false;
-
-    if (btn) {
-      btn.addEventListener('click', function() {
-        expanded = !expanded;
-        rows.forEach(function(row) {
-          if (row) row.style.display = expanded ? 'block' : 'none';
-        });
-        btn.textContent = expanded ? 'Show fewer ↑' : 'Show three more ↓';
-      });
-    }
-  })();
-</script>
 
 </body>
 </html>
